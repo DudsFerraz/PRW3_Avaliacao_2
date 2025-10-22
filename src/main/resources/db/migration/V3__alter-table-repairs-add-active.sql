@@ -1,0 +1,1 @@
+alter table repairs add active boolean default true;

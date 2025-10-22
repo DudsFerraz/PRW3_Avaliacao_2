@@ -1,0 +1,1 @@
+alter table repairs add color varchar(20);
