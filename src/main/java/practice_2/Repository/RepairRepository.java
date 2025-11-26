@@ -10,7 +10,7 @@ import java.util.Optional;
 
 
 @Repository
-public interface IRepairRepository extends JpaRepository<Repair, Long> {
+public interface RepairRepository extends JpaRepository<Repair, Long> {
 
     public Page<Repair> findAllByActiveTrue(Pageable pageable);
 

@@ -12,18 +12,17 @@ import practice_2.DTO.RepairCreationDTO;
 import practice_2.DTO.RepairFullDTO;
 import practice_2.DTO.RepairResponseDTO;
 import practice_2.Domain.Repair;
-import practice_2.Repository.IRepairRepository;
+import practice_2.Repository.RepairRepository;
 
 import java.net.URI;
-import java.util.List;
 
 @RestController
 @RequestMapping("/repair")
 public class RepairController {
 
-    private final IRepairRepository repairRepo;
+    private final RepairRepository repairRepo;
 
-    public RepairController(IRepairRepository repairRepo) {
+    public RepairController(RepairRepository repairRepo) {
         this.repairRepo = repairRepo;
     }
 
